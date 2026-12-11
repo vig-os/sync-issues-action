@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-24T16:59:55Z
-updated: 2026-12-07T17:53:59Z
+updated: 2026-12-10T18:54:27Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/sync-issues-action/issues/146
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-08T12:53:42.622Z
+synced: 2026-12-11T17:43:57.598Z
 ---
 
 # [Issue 146]: [Dependency Dashboard](https://github.com/vig-os/sync-issues-action/issues/146)
@@ -113,7 +113,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `@octokit/auth-app ^8.0.0`
  - `@eslint/js ^10.0.1`
  - `@types/jest ^30.0.0`
- - `@types/node ^25.5.0` → [Updates: `lock file @ 25.9.12`, `^26.0.0`]
+ - `@types/node ^25.5.0` → [Updates: `lock file @ 25.9.13`, `^26.0.0`]
  - `@typescript-eslint/eslint-plugin ^8.57.2` → [Updates: `lock file @ 8.75.0`]
  - `@typescript-eslint/parser ^8.57.2` → [Updates: `lock file @ 8.75.0`]
  - `@vercel/ncc ^0.45.0`
