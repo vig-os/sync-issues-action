@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-24T16:59:55Z
-updated: 2026-12-14T23:50:48Z
+updated: 2026-12-22T00:08:52Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/sync-issues-action/issues/146
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-15T21:17:12.043Z
+synced: 2026-12-22T08:33:20.789Z
 ---
 
 # [Issue 146]: [Dependency Dashboard](https://github.com/vig-os/sync-issues-action/issues/146)
@@ -114,17 +114,17 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `@eslint/js ^10.0.1`
  - `@types/jest ^30.0.0`
  - `@types/node ^25.5.0` → [Updates: `lock file @ 25.9.13`, `^26.0.0`]
- - `@typescript-eslint/eslint-plugin ^8.57.2` → [Updates: `lock file @ 8.76.0`]
- - `@typescript-eslint/parser ^8.57.2` → [Updates: `lock file @ 8.76.0`]
+ - `@typescript-eslint/eslint-plugin ^8.57.2` → [Updates: `lock file @ 8.77.0`]
+ - `@typescript-eslint/parser ^8.57.2` → [Updates: `lock file @ 8.77.0`]
  - `@vercel/ncc ^0.45.0` → [Updates: `lock file @ 0.45.1`]
  - `eslint ^10.1.0` → [Updates: `lock file @ 10.17.0`]
- - `globals ^17.4.0` → [Updates: `lock file @ 17.15.0`]
+ - `globals ^17.4.0` → [Updates: `lock file @ 17.15.1`]
  - `jest ^30.3.0`
  - `prettier ^3.8.1` → [Updates: `lock file @ 3.10.3`]
  - `ts-jest ^29.4.6` → [Updates: `lock file @ 29.4.15`]
  - `tsx ^4.7.0` → [Updates: `lock file @ 4.23.16`]
  - `typescript ^6.0.0`
- - `typescript-eslint ^8.57.2` → [Updates: `lock file @ 8.76.0`]
+ - `typescript-eslint ^8.57.2` → [Updates: `lock file @ 8.77.0`]
 
 </details>
 
