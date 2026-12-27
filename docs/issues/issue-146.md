@@ -2,7 +2,7 @@
 type: issue
 state: open
 created: 2026-07-24T16:59:55Z
-updated: 2026-12-22T22:56:19Z
+updated: 2026-12-26T15:16:49Z
 author: renovate[bot]
 author_url: https://github.com/renovate[bot]
 url: https://github.com/vig-os/sync-issues-action/issues/146
@@ -13,7 +13,7 @@ milestone: none
 projects: none
 parent: none
 children: none
-synced: 2026-12-23T08:24:44.193Z
+synced: 2026-12-27T08:19:29.193Z
 ---
 
 # [Issue 146]: [Dependency Dashboard](https://github.com/vig-os/sync-issues-action/issues/146)
@@ -121,7 +121,7 @@ The following updates have all been created. To force a retry/rebase of any, cli
  - `globals ^17.4.0` → [Updates: `lock file @ 17.15.1`]
  - `jest ^30.3.0`
  - `prettier ^3.8.1` → [Updates: `lock file @ 3.10.3`]
- - `ts-jest ^29.4.6` → [Updates: `lock file @ 29.4.15`]
+ - `ts-jest ^29.4.6` → [Updates: `lock file @ 29.4.16`]
  - `tsx ^4.7.0` → [Updates: `lock file @ 4.23.16`]
  - `typescript ^6.0.0`
  - `typescript-eslint ^8.57.2` → [Updates: `lock file @ 8.77.0`]
